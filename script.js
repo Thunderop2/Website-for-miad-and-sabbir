@@ -1,0 +1,1 @@
+alert('Do you like my website?');
